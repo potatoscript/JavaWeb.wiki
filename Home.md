@@ -1,6 +1,7 @@
 ### home
 - Web Browser →　Controller (Servlet) ⇔　Model (DataBase)
 - Controller (Servlet) →　View (JSP) →　Web Browser
+
 |||
 |---|---|
 | ■ [Create Simple Servlet](#Create-Servlet)||
