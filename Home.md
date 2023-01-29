@@ -25,7 +25,7 @@
  {
    // HttpServletRequest object allow you to fetch data from the client which was handled by Tomcat
    // HttpServletResponse allow to send the result response to the client 
-   public void service( HttpServletRequest req, HttpServletResponse res) 
+   public void service( HttpServletRequest req, HttpServletResponse res) throws IOException
    {
       int i = Integer.parseInt(req.getParameter("num1"));
       int j = Integer.parseInt(req.getParameter("num2"));
