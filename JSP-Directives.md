@@ -1,5 +1,4 @@
-## 📘 JSP Directives
-**JSP Directives** provide instructions to the JSP container, influencing how the JSP page is processed and compiled into a servlet. They set global configurations for the JSP page and do not produce any output to the client
+📘**JSP Directives** provide instructions to the JSP container, influencing how the JSP page is processed and compiled into a servlet. They set global configurations for the JSP page and do not produce any output to the client
 
 **General Syntax:**
 ```jsp
